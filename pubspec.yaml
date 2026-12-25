@@ -1,0 +1,7 @@
+name: question1_bank_account
+description: Question 1 solution.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
